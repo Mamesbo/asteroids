@@ -1,10 +1,11 @@
 from turtle import xcor
 import pygame
 
-from constants import PLAYER_RADIOUS, LINE_WIDTH, PLAYER_TURN_SPEED, PLAYER_SPEED
+from constants import PLAYER_RADIUS, LINE_WIDTH, PLAYER_TURN_SPEED, PLAYER_SPEED
 from circleshape import CircleShape
 
 class Player(CircleShape):
+
 
     def  __init__(self, x: float, y: float, radius: float) -> None:
         super().__init__(x, y, radius)
